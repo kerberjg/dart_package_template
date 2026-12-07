@@ -1,4 +1,6 @@
-include: package:lints/recommended.yaml
+include:
+  - package:lints/core.yaml
+  # Your custom lint includes can be added below
 
 analyzer:
   exclude:
@@ -8,21 +10,18 @@ analyzer:
     implicit-casts: false
     implicit-dynamic: false
   errors:
+    # Special pub.dev rules - DO NOT TOUCH!
     unused_import: warning
     dead_code: warning
     public_member_api_docs: error
+    # Your custom analyzer options can be added below
 
-lints:
-  - public_member_api_docs
-  - camel_case_types
-  - camel_case_extensions
-  - file_names
-  - package_names
-  - library_prefixes
-  - non_constant_identifier_names
-  - constant_identifier_names
-  - directives_ordering
-  - curly_braces_in_flow_control_structures
+linter:
+  rules:
+    # Special pub.dev rules - DO NOT TOUCH!
+    - package_names
+    - public_member_api_docs
+    # Your custom lint rules can be added below
 
 formatter:
   page_width: 80

@@ -2,13 +2,21 @@ library;
 
 /// Enum of supported [Calculator] operations.
 enum Operation {
+  /// Addition operation.
   add('+'),
+
+  /// Subtraction operation.
   subtract('-'),
+
+  /// Multiplication operation.
   multiply('*'),
+
+  /// Division operation.
   divide('/');
 
+  /// The char symbol representing the operation.
   final String symbol;
-  const Operation(this.symbol);
+  const Operation(this.symbol) : assert(symbol.length == 1);
 }
 
 /// A simple [Calculator] with basic arithmetic operations.
