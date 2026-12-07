@@ -7,21 +7,27 @@
     This helps us review and merge your contribution more efficiently 🫶
 -->
 
-<!-- 🛑 **Please fill out the information below. Issues missing the required information will be automatically closed** 🛑 -->
+<!-- 🛑 **Please fill out the information below. Pull requests missing the required information will be automatically closed** 🛑 -->
 
-## Related issue(s)
+<!-- ************** -->
+<!-- What changed? -->
+<!-- Clearly describe the changes made in this pull request -->
+<!-- ************** -->
+
+Description goes here
+
+### Related issue(s)
 <!-- Link to any related issues or pull requests here -->
 
-## Type of Change
+### Type of Change
 <!--- Put an `x` in all the boxes that apply: -->
 
+- [ ] ❌ Breaking change (a change that would cause existing functionality to work differently or break)
 - [ ] ✨ Feature (new API/UI/functionality)
 - [ ] 🐛 Bug fix (fixes an issue)
-- [ ] ❌ Breaking change (a change that would cause existing functionality to work differently or break)
 - [ ] 🧹 Code refactor
+- [ ] 🧪 Test update
+- [ ] 💚 QA/QoL improvement
 - [ ] ✅ CI/CD/Build configuration change
 - [ ] 📚 Documentation
 - [ ] 🧹 Chore
-
-## Description
-<!--- Describe your changes in detail -->
