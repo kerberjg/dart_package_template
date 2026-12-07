@@ -8,6 +8,8 @@ on:
   schedule:
     - cron: "0 12 * * 3"
   pull_request:
+  pull_request_target:
+    types: [converted_to_draft, ready_for_review]
   push:
     branches:
       - main
